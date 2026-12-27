@@ -43,4 +43,4 @@ The key is copied into the app you build, and anyone with that build can read it
 
 ---
 
-Not medical advice. Exposure times are rough estimates that can be wrong for you, and no tan is risk-free. The app sends your location to OpenWeather to get the forecast. Not affiliated with OpenWeather. No license has been chosen yet.
+Not medical advice. Exposure times are rough estimates that can be wrong for you, and no tan is risk-free. The app sends your location to OpenWeather to get the forecast. Not affiliated with OpenWeather.
